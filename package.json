@@ -1,0 +1,17 @@
+{
+  "name": "weather-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "test:e2e:ui": "playwright test --ui",
+    "codegen": "playwright codegen https://weather.com/",
+    "pw:install": "playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.2",
+    "dotenv": "^16.4.5"
+  }
+}
+
